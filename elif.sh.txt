@@ -1,0 +1,8 @@
+#!/bin/bash
+read -p "Enter your country" country	#Check the country and respond accordingly
+if ["$country" = "Canada"];
+then echo "You are Canadian"
+elif ["$country" = "India"];
+then echo "You are from Nepal"
+else echo "You are from Earth"
+fi

@@ -1,0 +1,8 @@
+#!/bin/bash
+define the age variable
+age=20
+# Check if the age is 18
+if ["$age" -eq 18 ];
+then echo "You can vote"
+else echo "You can't vote"
+fi

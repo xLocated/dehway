@@ -1,0 +1,13 @@
+#!/bin/bash
+# Display menu options
+echo "Hey, choose an option"
+echo "a = To see the current date"
+echo "b = List all files in the current directory"
+# Read the user's choice
+read -p "Enter your choice: " choice
+# Use a case statement to handle choices
+case $choice in
+	a) date ;;
+	b) ls ;;
+	*) echo "Invalid input" ;;
+esac

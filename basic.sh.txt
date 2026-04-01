@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "Today is a beautiful day"
+date
+whoami

@@ -1,0 +1,15 @@
+#!/bin/bash 
+
+a=10 
+
+# Start the until loop 
+
+until [ "$a" -eq 1 ] 
+
+do 
+
+  echo "$a" 
+
+  a=$((a - 1)) # Correct way to decrement the value of 'a' 
+
+done 

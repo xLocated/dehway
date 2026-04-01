@@ -1,0 +1,31 @@
+#!/bin/bash 
+
+ 
+
+# Define the first function 
+
+myFun() {  
+
+  echo "Hi, this is myFun"   
+
+} 
+
+# Define the second function in an alternate way 
+
+myFun1() { 
+
+  echo "Hello, this is myFun1" 
+
+} 
+
+# Call the functions 
+
+myFun        # Correctly calling myFun 
+
+myFun1       # Correctly calling myFun1 
+
+execution- ./function_demo.sh 
+
+output- Hi, this is myFun 
+
+Hello, this is myFun1 

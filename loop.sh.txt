@@ -1,0 +1,42 @@
+#!/bin/bash 
+
+ 
+
+# First way of using a for loop 
+
+echo "First way of for loop:" 
+
+for i in 1 2 3 
+
+do 
+
+  echo "Number is $i" 
+
+done 
+
+echo 
+
+echo "Second way of for loop:" 
+
+# Second way using strings 
+
+for j in raju sham rao 
+
+do 
+
+  echo "Name is $j" 
+
+done 
+echo 
+
+echo "Third way of for loop:" 
+
+# Third way using a range 
+
+for x in {1..5} 
+
+do  
+
+  echo "Number is $x" 
+
+done 

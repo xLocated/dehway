@@ -1,0 +1,50 @@
+
+#!/bin/bash 
+
+# Define the addition function 
+
+addition() { 
+
+  local num1=$1   # First argument 
+
+  local num2=$2   # Second argument 
+
+  let sum=$num1+$num2   # Perform addition 
+
+  echo "Sum of $num1 and $num2 is $sum"  # Output the result 
+
+} 
+
+# Call the function with arguments 
+
+addition 5 10 
+
+execute -./function_args.shà outputà”sum of 5 and 10 is 15” 
+
+ 
+
+================================================================= 
+
+To run script directly à get the real path of script and run it  
+
+Eg— 
+
+1. Using realpath Command 
+
+The realpath command prints the absolute path of a file, resolving any symbolic links and relative paths. 
+
+Example: 
+
+realpath filename 
+
+Replace filename with the name of your file. 
+
+This will print the full absolute path of the file. 
+
+Example: 
+
+realpath switch.sh 
+
+To run script directly -- 
+
+bash //home/chang/Desktop/switch.sh

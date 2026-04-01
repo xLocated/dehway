@@ -1,0 +1,14 @@
+
+ LVM Configuration: 
+
+ lvscan
+
+
+ Partition Configuration: 
+
+ fdisk -l
+
+
+ Mounted Filesystems: 
+
+ df -hT

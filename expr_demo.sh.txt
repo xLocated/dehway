@@ -1,0 +1,11 @@
+#!/bin/bash 
+
+a=10  # Initialize the variable 
+
+((a++))  # Increment 'a' by 1 
+
+((a = a + 20))  # Add 20 to 'a' 
+
+echo "$a"  # Print the value of 'a' 
+
+output =31
